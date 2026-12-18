@@ -1,6 +1,4 @@
-# rir\_country\_blocks.py — user guide
-
-Dec 10, 2026 · @Matt Melbourne
+# rir_country_blocks.py — user guide
 
 ## Overview
 
@@ -312,10 +310,10 @@ Every successful run also writes an ASN list and an AS-name list per country or 
 **summary.json fields:**
 
 - `status`: `ok`, or `forced` when a check was overridden.
-- `sources[]`: URL or path, how it was obtained, size, SHA-256, registry, serial, record count, data date and age in days. The AS-names download is recorded separately, in asn\_names\_source.
+- `sources[]`: URL or path, how it was obtained, size, SHA-256, registry, serial, record count, data date and age in days. The AS-names download is recorded separately, in asn_names_source.
 - `options`, `exclusions`, `warnings`, `overridden`.
-- `files_written` (the count), `files` (every file written this run, as paths relative to the output folder, including the state and summary files) and `files_removed` (files left by earlier runs that this run deleted because they no longer apply). With --prune, files\_pruned lists the files it deleted. Downloads in the cache aren't listed.
-- `lists.<name>`: kind (country or group), members, ASN count, number of those ASNs with a name (asns\_named), and per address family:
+- `files_written` (the count), `files` (every file written this run, as paths relative to the output folder, including the state and summary files) and `files_removed` (files left by earlier runs that this run deleted because they no longer apply). With --prune, files_pruned lists the files it deleted. Downloads in the cache aren't listed.
+- `lists.<name>`: kind (country or group), members, ASN count, number of those ASNs with a name (asns_named), and per address family:
   - prefix count and address count (IPv6 also as a number of /48s);
   - addresses removed by exclusions;
   - change since the last run (added, removed, percentage);
