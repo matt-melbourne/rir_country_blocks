@@ -1,0 +1,19 @@
+# Generated output and downloaded data
+country-blocks/
+.cache/
+.state.json
+.lock
+summary.json
+summary.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
