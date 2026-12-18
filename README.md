@@ -13,3 +13,7 @@ Python 3.8+, standard library only.
 ```
 
 See [GUIDE.md](GUIDE.md) for the full user guide.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
