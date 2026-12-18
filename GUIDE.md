@@ -10,7 +10,7 @@ By default it uses the combined NRO report, which merges all five RIRs and IANA 
 
 **What the country means:** the country code in RIR data is the country of the organisation holding the address space, not where the addresses are used. See Limitations.
 
-*Diagram: A run writes nothing unless the safety checks pass (what happens during a run · 5 steps, 1 decision)*
+![Flow diagram: sources, fetch with SHA-256 check, parse, build lists, then a safety-check decision. If the checks pass, the output is written; if not, the run stops with exit 4 and writes nothing, unless --force-update is given.](flow-diagram.png)
 
 If a safety check fails, the run stops and the previous output stays in place; `--force-update` writes the new output anyway.
 
